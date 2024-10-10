@@ -5,8 +5,8 @@ Bienvenido a la wiki de ISO  Grupo BC06
  - Marcos Ruiz Barrajón
  - Pedro Vizcaino Arroyo
  - Samuel Valiente López
- - Adrián Alameda 
+ - Adrián Alameda Alcaide 
  - Darío López García
- - Álvaro
+ - Álvaro García Martínez
 
 2. Actas de reuniones
