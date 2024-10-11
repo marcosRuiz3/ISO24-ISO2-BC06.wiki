@@ -1,4 +1,4 @@
-### Bienvenido a la wiki de ISO  Grupo BC06
+#### Bienvenido a la wiki de ISO  Grupo BC06
 
 ## 1. Integrantes del equipo
  
