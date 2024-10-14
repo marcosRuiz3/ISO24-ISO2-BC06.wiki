@@ -1,6 +1,6 @@
-### Reunión 14/10/24 (17:30 - 18:45) Elaboración de los requisitos, casos de usos y tareas.
+## Reunión 14/10/24 (17:30 - 18:45) Elaboración de los requisitos, casos de usos y tareas.
 
-## Participantes: 
+# Participantes: 
 
 Marcos Ruiz Barrajón 
 
@@ -14,7 +14,7 @@ Samuel Vicente Valiente López
 
 Pedro Vizcaíno Arroyo 
 
-## Objetivo de la reunión: Identificación de los requisitos del proyecto 
+# Objetivo de la reunión: Identificación de los requisitos del proyecto 
 
  
 
