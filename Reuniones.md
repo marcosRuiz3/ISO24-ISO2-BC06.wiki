@@ -72,7 +72,7 @@ Posteriormente, haremos el análisis de los requisitos funcionales que tiene cad
 
 •  Seleccionar e incorporar a los implicados de los datos como colaboradores específicos de un proyecto habilitándoles en la ejecución de cada uno de proyectos, describiendo los aspectos de seguridad que deben tener para acceder a los datos. 
 
-Implicados en los datos: 
+# Implicados en los datos: 
 
 •  Proponer datos al mapa de datos. 
 
