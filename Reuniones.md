@@ -1,4 +1,4 @@
-## Reunión 14/10/24 (17:30 - 18:45) Elaboración de los requisitos, casos de usos y tareas.
+###  Reunión 14/10/24 (17:30 - 18:45) Elaboración de los requisitos, casos de usos y tareas.
 
 # Participantes: 
 
