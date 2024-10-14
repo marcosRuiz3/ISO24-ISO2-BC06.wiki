@@ -14,7 +14,7 @@ Samuel Vicente Valiente López
 
 Pedro Vizcaíno Arroyo 
 
-Objetivo de la reunión: Identificación de los requisitos del proyecto 
+## 2. Objetivo de la reunión: Identificación de los requisitos del proyecto 
 
  
 
@@ -66,13 +66,13 @@ Posteriormente, haremos el análisis de los requisitos funcionales que tiene cad
 
  
 
-Propietarios de los datos: 
+## 3. Propietarios de los datos: 
 
 •  Configurar los proyectos para la creación de un mapa de activos de datos para uno o varios procesos de negocio.  
 
 •  Seleccionar e incorporar a los implicados de los datos como colaboradores específicos de un proyecto habilitándoles en la ejecución de cada uno de proyectos, describiendo los aspectos de seguridad que deben tener para acceder a los datos. 
 
-Implicados en los datos: 
+## 4. Implicados en los datos: 
 
 •  Proponer datos al mapa de datos. 
 
@@ -80,7 +80,7 @@ Implicados en los datos:
 
  
 
-Gestores de Seguridad: 
+## 5. Gestores de Seguridad: 
 
 •  Administrar los permisos de acceso a los distintos tipos de usuario (implicados, gestores, …) para que puedan acceder a los recursos gestionados por la herramienta. 
 
