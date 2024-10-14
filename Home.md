@@ -10,9 +10,9 @@
  - Álvaro García Martínez
 
 # 2. Actas de reuniones
- - Reunión 11/10/24 (10:00 - 11:30) Elaboración de los requisitos, casos de usos y tareas.
+ - Reunión 14/10/24 (17:30 - 18:45) Elaboración de los requisitos, casos de usos y tareas.
 
-Participantes: 
+#Participantes: 
 
 Marcos Ruiz Barrajón 
 
@@ -26,7 +26,7 @@ Samuel Vicente Valiente López
 
 Pedro Vizcaíno Arroyo 
 
-Objetivo de la reunión: Identificación de los requisitos del proyecto 
+# Objetivo de la reunión: Identificación de los requisitos del proyecto 
 
  
 
@@ -78,7 +78,7 @@ Posteriormente, haremos el análisis de los requisitos funcionales que tiene cad
 
  
 
-Propietarios de los datos: 
+#Propietarios de los datos: 
 
 •  Configurar los proyectos para la creación de un mapa de activos de datos para uno o varios procesos de negocio.  
 
