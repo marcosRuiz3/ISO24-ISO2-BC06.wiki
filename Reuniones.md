@@ -66,7 +66,7 @@ Posteriormente, haremos el análisis de los requisitos funcionales que tiene cad
 
  
 
-#Propietarios de los datos: 
+# Propietarios de los datos: 
 
 •  Configurar los proyectos para la creación de un mapa de activos de datos para uno o varios procesos de negocio.  
 
