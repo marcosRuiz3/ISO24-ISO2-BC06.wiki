@@ -95,3 +95,5 @@ Usuarios de los Metadatos:
  
 
 Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la planificación del proyecto que llevaremos a cabo en la próxima reunión. 
+
+# Próxima reunión Domingo 20 de Octubre (Provisional)
