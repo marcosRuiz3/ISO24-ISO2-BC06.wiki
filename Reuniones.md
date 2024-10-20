@@ -103,11 +103,29 @@ Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la plan
 
 * El proyecto comenzó el día 14 de octubre. 
 
+* Trabajaremos 40h laborables 
+
+* Dependiendo de las necesidades, trabajaremos  
+
 * El proyecto debe estar finalizado para el día 20 de diciembre. 
 
 * Las tareas se realizarán al menos entre dos personas. 
 
 * Varias tareas pueden solaparse a lo largo del tiempo. 
+
+* Un Requisito Funcional se mapeará en un solo Caso de Uso (1:1) 
+
+* Un Caso de Uso se realizará en una y solo una iteración (1:1) 
+
+* La línea base de la arquitectura quedará definida una vez acabados los tres primeros casos de uso, es decir, la iteración 1, 2 y 3 
+
+* Para dar por finalizada la fase de elaboración tenemos que tener terminados los tres primeros casos de uso. 
+
+* Todos los trabajadores saben hacer de todo. 
+
+* Como la arquitectura del sistema es cliente/servidor con la misma especificación de requisitos de usuario, hay que desarrollar dos sistemas para los que se han identificado sus esfuerzos en las dos siguientes tablas (Tabla Cliente y T. Servidor). 
+
+* Todos los trabajadores cobran 20€/hora  
 
 ## 2. Planificación:
 | Requisitos | Descripción                                                                 |
