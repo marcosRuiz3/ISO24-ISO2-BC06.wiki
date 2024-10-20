@@ -96,7 +96,7 @@ Usuarios de los Metadatos:
 
 Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la planificación del proyecto que llevaremos a cabo en la próxima reunión. 
 
-# Segunda reunión Domingo 20 de Octubre (20:00 - 22:30) Elaboración de restricciones, planificación y calendario del proyecto.
+# 2ª Reunión Domingo 20 de Octubre (20:00 - 22:00) Elaboración de restricciones, planificación y calendario del proyecto.
 ## 1. Restricciones: 
 
 * Contamos con un equipo de 6 personas. 
@@ -176,6 +176,6 @@ Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la plan
 
 
 
-
+# 3ª Reunión Domingo 27 de Octubre (20:00) Provisional.
 ## 3. Calendario: 
 
