@@ -96,7 +96,7 @@ Usuarios de los Metadatos:
 
 Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la planificación del proyecto que llevaremos a cabo en la próxima reunión. 
 
-# Próxima reunión Domingo 20 de Octubre (20:00 - 21:00) Elaboración de restricciones, planificación y calendario del proyecto.
+# Segunda reunión Domingo 20 de Octubre (20:00 - 21:00) Elaboración de restricciones, planificación y calendario del proyecto.
 ## 1. Restricciones: 
 
 * Contamos con un equipo de 6 personas. 
@@ -110,7 +110,7 @@ Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la plan
 * Varias tareas pueden solaparse a lo largo del tiempo. 
 
 ## 2. Planificación:
-| Código | Descripción                                                                 |
+| Requisitos | Descripción                                                                 |
 |--------|------------------------------------------------------------------------------|
 | R.F.1  | Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato…  |
 | R.F.2  | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de las conexiones a repositorios de datos con conectores (JDBC, ODBC, etc.).   |
