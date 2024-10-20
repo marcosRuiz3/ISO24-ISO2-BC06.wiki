@@ -96,4 +96,20 @@ Usuarios de los Metadatos:
 
 Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la planificación del proyecto que llevaremos a cabo en la próxima reunión. 
 
-# Próxima reunión Domingo 20 de Octubre (Provisional)
+# Próxima reunión Domingo 20 de Octubre (20:00 - 21:00) Elaboración de restricciones, planificación y calendario del proyecto.
+## 1. Restricciones: 
+
+* Contamos con un equipo de 6 personas. 
+
+* El proyecto comenzó el día 14 de octubre. 
+
+* El proyecto debe estar finalizado para el día 20 de diciembre. 
+
+* Las tareas se realizarán al menos entre dos personas. 
+
+* Varias tareas pueden solaparse a lo largo del tiempo. 
+
+## 2. Planificación calendario:
+
+## 3. Calendario: 
+
