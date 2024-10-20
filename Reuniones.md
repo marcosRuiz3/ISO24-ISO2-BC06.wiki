@@ -109,7 +109,23 @@ Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la plan
 
 * Varias tareas pueden solaparse a lo largo del tiempo. 
 
-## 2. Planificación calendario:
+## 2. Planificación:
+| Código | Descripción                                                                 |
+|--------|------------------------------------------------------------------------------|
+| R.F.1  | Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato…  |
+| R.F.2  | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de las conexiones a repositorios de datos con conectores (JDBC, ODBC, etc.).   |
+| R.F.3  | Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico.   |
+| R.F.4  | Configurar los proyectos para la creación de un mapa de activos de datos…   |
+| R.F.5  | Seleccionar e incorporar a los implicados de los datos como colaboradores específicos de un proyecto…   |
+| R.F.6  | Proponer datos al mapa de datos.   |
+| R.F.7  | Proponer metadatos para los datos identificados…  |
+| R.F.8  | Administrar los permisos de acceso a los distintos tipos de usuario (implicados, gestores, …) para que puedan acceder a los recursos gestionados por la herramienta.  |
+| R.F.9  | Realizar las pertinentes mediciones y evaluaciones de calidad de datos…  |
+| R.F.10 | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad que pueden tener.  |
+
+
+
+
 
 ## 3. Calendario: 
 
