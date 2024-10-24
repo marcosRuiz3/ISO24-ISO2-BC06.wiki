@@ -173,6 +173,13 @@ Una vez ya seleccionados los requisitos del sistema pasaremos a realizar la plan
 | R.F.9 | CDU 9  | 5         |2            |  7        |  20     |   30             | 6         |
 | R.F.10| CDU 10 | 6         |1            |  6        | 10       |  20              | 4        |
 
+### Planificación horas y coste
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/Tabla3.png?raw=true)
+
+### Planificación fases
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/Tabla4.png?raw=true)
 
 
 
