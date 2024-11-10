@@ -50,4 +50,6 @@
 
 
 
+### Planificación fases
 
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/TablaIT4.png?raw=true)
