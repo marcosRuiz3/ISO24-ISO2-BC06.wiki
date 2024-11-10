@@ -1,5 +1,4 @@
 # Reunión 4 10/11/24 (20:45 - 22:00)
-En esta reunión el objetivo será el de terminar con la planificación de las iteraciones restantes. Además, hemos añadido un requisito funcional a la planificación que será la de login y autenticación. Por lo tanto, la linea base y la fase de elaboración se darán por finalizadas una vez implementados los 4 primeros casos de uso (4 primeras iteraciones).
 
 | Requisitos | Descripción                                                                 |
 |--------|------------------------------------------------------------------------------|
