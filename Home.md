@@ -6,7 +6,7 @@
  - Pedro Vizcaino Arroyo :arrow_right:  Pedro.Vizcaino1@alu.uclm.es
  - Samuel Valiente López :arrow_right: samuelvicente.valiente@alu.uclm.es
  - Adrián Alameda Alcaide :arrow_right: Adrian.Alameda1@alu.uclm.es
- - Darío López García :arrow_right: dariolopezgarcia10@gmail.com
+ - Darío López García :arrow_right: Dario.Lopez@alu.uclm.es
  - Álvaro García Martínez :arrow_right: Alvaro.garcia60@alu.uclm.es
 
 # 2. Explicación de proyecto
