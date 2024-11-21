@@ -11,3 +11,8 @@
 
 # 2. Explicación de proyecto
 
+# 3. Funcionamiento de Github
+## 3.1 Code
+## 3.2 Issue
+## 3.3 Pull requests
+
