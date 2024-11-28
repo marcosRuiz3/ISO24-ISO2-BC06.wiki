@@ -1,16 +1,18 @@
 ## 1. Participantes: 
 
-Marcos Ruiz Barrajón 
+* Marcos Ruiz Barrajón ➡️ [marcos.ruiz3@alu.uclm.es](mailto:marcos.ruiz3@alu.uclm.es)
 
-Darío López García 
+* Pedro Vizcaino Arroyo ➡️ [Pedro.Vizcaino1@alu.uclm.es](mailto:Pedro.Vizcaino1@alu.uclm.es)
 
-Adrián Alameda Alcaide 
+* Samuel Valiente López ➡️ [samuelvicente.valiente@alu.uclm.es](mailto:samuelvicente.valiente@alu.uclm.es)
 
-Samuel Vicente Valiente López 
+* Adrián Alameda Alcaide ➡️ [Adrian.Alameda1@alu.uclm.es](mailto:Adrian.Alameda1@alu.uclm.es)
 
-Álvaro García Martínez 
+* Darío López García ➡️ [Dario.Lopez@alu.uclm.es](mailto:Dario.Lopez@alu.uclm.es)
 
-Pedro Vizcaíno Arroyo 
+* Álvaro García Martínez ➡️ [Alvaro.garcia60@alu.uclm.es](mailto:Alvaro.garcia60@alu.uclm.es)
+
+
 
 # 1ª Reunión Lunes 14 octubre 2024  (17:30 - 18:45) Análisis e identificación de los requisitos.
 
