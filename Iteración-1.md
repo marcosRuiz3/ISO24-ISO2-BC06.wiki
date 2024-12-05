@@ -53,3 +53,31 @@
 ### Planificación fases
 
 ![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/TablaIT4.png?raw=true)
+
+
+### Requisitos
+Nombre: login y autenticación 
+
+Descripción: esta funcionalidad permite a los usuarios autenticarse en el sistema mediante sus credenciales 
+
+Para ello el usuario debe estar registrado en el programa y deberá de ser uno de los tipos de usuario que están definidos en el sistema. El servidor se encargará de darle acceso al usuario si se ha registrado o ha accedido con éxito. 
+
+
+### Análisis
+A continuación, hemos realizado el diagrama de análisis correspondiente 
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/DiagramaComunicacionit1.png?raw=true)
+
+### Diseño
+Hemos realizado el diagrama de clases de diseño de la funcionalidad de Iniciar Sesión. 
+
+Este diseño sigue una arquitectura en capas que separa claramente la lógica de presentación, dominio y persistencia.  
+
+En el lado del cliente, la funcionalidad afecta a todos los tipos de usuario que existen, por lo que hemos decidido incorporar esta funcionalidad en el sistema de Usuario, que será común a todos.  Mientras que, en el lado del servidor, necesitamos saber qué tipo de usuario es el que ha iniciado sesión en el sistema para darle unos permisos u otros.
+
+Diagrama por parte del cliente 
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/DiagramaClaseIT1Cliente.png?raw=true)
+
+Diagrama por parte del servidor 
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/DiagramaClaseIT1Server.png?raw=true)
