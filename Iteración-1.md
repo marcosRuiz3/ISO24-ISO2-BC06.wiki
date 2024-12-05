@@ -65,7 +65,7 @@ Para ello el usuario debe estar registrado en el programa y deberá de ser uno d
 
 ### Análisis
 A continuación, hemos realizado el diagrama de análisis correspondiente 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/DiagramaComunicacionit1.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/main/DiagramaComunicacionit1.png?raw=true)
 
 ### Diseño
 Hemos realizado el diagrama de clases de diseño de la funcionalidad de Iniciar Sesión. 
@@ -76,8 +76,8 @@ En el lado del cliente, la funcionalidad afecta a todos los tipos de usuario que
 
 Diagrama por parte del cliente 
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/DiagramaClaseIT1Cliente.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/main/DiagramaClaseIT1Cliente.png?raw=true)
 
 Diagrama por parte del servidor 
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/resources/DiagramaClaseIT1Server.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/main/DiagramaClaseIT1Server.png?raw=true)
