@@ -8,11 +8,11 @@ Para ello, los datos compartidos serán registrados junto con los permisos asign
 
 Por lo tanto, podemos destacar tres funcionalidades: 
 
-**Permitir compartir datos:** Los usuarios deben poder compartir datos con otros usuarios del sistema. 
+* **Permitir compartir datos:** Los usuarios deben poder compartir datos con otros usuarios del sistema. 
 
-**Gestionar permisos de compartición:** Los usuarios deben poder definir y gestionar los permisos de acceso a los datos compartidos. 
+* **Gestionar permisos de compartición:** Los usuarios deben poder definir y gestionar los permisos de acceso a los datos compartidos. 
 
-**Autorización del uso del dato:** Los usuarios deben poder autorizar o revocar el uso de los datos compartidos en cualquier momento. 
+* **Autorización del uso del dato:** Los usuarios deben poder autorizar o revocar el uso de los datos compartidos en cualquier momento. 
 
 
 # ANÁLISIS 
@@ -21,11 +21,14 @@ Por lo tanto, podemos destacar tres funcionalidades:
 
 A continuación se muestra el diagrama de análisis del lado del cliente 
 
-Imagen cliente
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it2/Resource_IT2/IT2_Cliente.png?raw=true)
+
 
 Del lado del servidor: 
 
-Imagen servidor
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it2/Resource_IT2/IT2_Server.png?raw=true)
+
+
 
 # DISEÑO 
 
@@ -39,3 +42,5 @@ Cliente:
 
 
 Servidor: 
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it2/Resource_IT2/IT2_Class_Server.png?raw=true)
