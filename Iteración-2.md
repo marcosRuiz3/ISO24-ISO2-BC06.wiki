@@ -35,4 +35,7 @@ Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas imp
 
 Cliente: 
 
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it2/Resource_IT2/IT2_Class_Cliente.png?raw=true)
+
+
 Servidor: 
