@@ -6,7 +6,7 @@ Descripción: esta funcionalidad permite a los usuarios compartir datos específ
 
 Para ello, los datos compartidos serán registrados junto con los permisos asignados en un repositorio centralizado, y las operaciones de accesos serán validadas por el sistema antes de ejecutarse. El servidor verificará que los permisos sean válidos y gestionará el acceso según las reglas definidas. 
 
-Por lo tanto, podemos destacar tres funcionalidades: 
+Por lo tanto, podemos destacar tres funcionalidades que son: 
 
 * **Permitir compartir datos:** Los usuarios deben poder compartir datos con otros usuarios del sistema. 
 
