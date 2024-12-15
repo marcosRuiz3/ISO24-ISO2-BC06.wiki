@@ -6,24 +6,28 @@
 # Análisis
 
 Por parte del cliente tenemos el siguiente diagrama de comunicación:
-[Imagen comunicacion cliente]
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it3/Resource%20_IT3/IT3_Cliente.png?raw=true)
 
 
 
 Por parte del Servidor tenemos el siguiente diagrama de comunicación:
-[Imagen comunicacion server]
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it3/Resource%20_IT3/IT3_Servidor.png?raw=true)
 
 # Diseño
 
 Con respecto al diseño es importante remarcar que la parte de la gestión de la base de datos no es necesario modelarlo ya que es ajeno a la aplicación. 
 
 Cliente 
-[Imagen Clase cliente]
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it3/Resource%20_IT3/Diagrama_clases%20It3_Cliente.png?raw=true)
 
 
 
 Servidor
-[imagen Clase server]
 
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it3/Resource%20_IT3/Diagrama_clasesIt3_Servidor.png?raw=true)
 
 
