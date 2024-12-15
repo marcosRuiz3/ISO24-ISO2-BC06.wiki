@@ -4,6 +4,17 @@ Las características que hemos decido abordar en nuestro software son las siguie
 
 # Usabilidad
 
+
+Es importante garantizar que todos los usuarios, incluidos aquellos con 
+poca experiencia, puedan interactuar y usar de manera eficaz el sistema. Al incluir este 
+requisito una de las partes más importantes será el diseño de la interfaz, ya que debemos 
+asegurarnos de que sea intuitiva y fácil de navegar. Esto requerirá un mayor gasto de 
+recursos en la fase de diseño y pruebas para poder testas y realizar estudios de experiencia 
+de usuario, además de añadir ajustes iterativos en la interfaz, pero esto a su vez nos 
+aseguraría una mejora significativa en la adopción del sistema y la productividad de los 
+usuarios al utilizar nuestro programa, consiguiendo al mismo tiempo llegar a más usuarios 
+menos experimentados. 
+
 # Fiabilidad
 
 La fiabilidad es una de las partes esenciales en un sistema de gestión de 
@@ -28,12 +39,3 @@ acceder y modificar los datos, protegiendo la integridad y confidencialidad del 
 
 ## Confidencialidad
 
-Es importante garantizar que todos los usuarios, incluidos aquellos con 
-poca experiencia, puedan interactuar y usar de manera eficaz el sistema. Al incluir este 
-requisito una de las partes más importantes será el diseño de la interfaz, ya que debemos 
-asegurarnos de que sea intuitiva y fácil de navegar. Esto requerirá un mayor gasto de 
-recursos en la fase de diseño y pruebas para poder testas y realizar estudios de experiencia 
-de usuario, además de añadir ajustes iterativos en la interfaz, pero esto a su vez nos 
-aseguraría una mejora significativa en la adopción del sistema y la productividad de los 
-usuarios al utilizar nuestro programa, consiguiendo al mismo tiempo llegar a más usuarios 
-menos experimentados. 
