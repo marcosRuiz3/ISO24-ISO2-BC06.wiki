@@ -1,4 +1,4 @@
-# Iteración 1
+
 
 ## Requisitos del Sistema
 
