@@ -11,15 +11,21 @@
 Por parte del cliente
 
 
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it4/Resource/Diagrama_Análisis-Cliente.png?raw=true)
 
 
 Por parte del servidor
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it4/Resource/Diagrama_Análisis-Cliente.png?raw=true)
 
 # Diseño
 
 
+
 Por parte del cliente
 
-
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it4/Resource/Diagrama_Clases-Cliente.png?raw=true)
 
 Por parte del servidor
+
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it4/Resource/Diagrama_Clases-Servidor.png?raw=true)
