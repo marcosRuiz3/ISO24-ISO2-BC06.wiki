@@ -16,7 +16,7 @@ Por parte del cliente
 
 Por parte del servidor
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it4/Resource/Diagrama_Análisis-Cliente.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it4/Resource/Diagrama_An%C3%A1lisis-Servidor.png?raw=true)
 
 # Diseño
 
