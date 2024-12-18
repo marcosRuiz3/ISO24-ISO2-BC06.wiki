@@ -1,4 +1,3 @@
-Iteración 6
 # Requisitos
 
 **Nombre:**  Proponer datos al mapa de datos y Proponer metadatos para los datos identificados, pudiendo llegar a usar las funcionalidades de descubrir datos en los repositorios de datos. 
@@ -28,6 +27,7 @@ Servidor
 # Diseño
 
 Cliente 
+
 ![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it6-ImplicadosDatos/Resource/DiagramaClases_Cliente.png?raw=true)
 
 
