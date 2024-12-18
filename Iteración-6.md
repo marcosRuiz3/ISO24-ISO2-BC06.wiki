@@ -28,9 +28,9 @@ Servidor
 # Diseño
 
 Cliente 
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it6-ImplicadosDatos/Resource/DiagramaClases_Cliente.png?raw=true)
 
-https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it6-ImplicadosDatos/Resource/DiagramaClases_Cliente.png
 
 Servidor
 
-https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it6-ImplicadosDatos/Resource/DiagramaClases_Servidor.png
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it6-ImplicadosDatos/Resource/DiagramaClases_Servidor.png?raw=true)
