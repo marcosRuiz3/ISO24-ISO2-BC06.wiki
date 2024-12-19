@@ -72,7 +72,7 @@ El servidor verificará el acceso del usuario para garantizar la autenticación 
 ### **Análisis**
 **Diagrama de Análisis:**
 
-![Diagrama de Análisis](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/main/DiagramaComunicacionit1.png?raw=true)
+![Diagrama de Análisis](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it1/Resource/DiagramaAn%C3%A1lisis.png?raw=true)
 
 ---
 
@@ -87,12 +87,12 @@ En el lado del cliente, la funcionalidad afecta a todos los tipos de usuario que
 
 **Diagrama de Clases del Cliente:**
 
-![Diagrama Cliente](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/main/DiagramaClaseIT1Cliente.png?raw=true)  
+![Diagrama Cliente](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it1/Resource/DiagramaClses_Cliente.png?raw=true)  
 
 
 **Diagrama de Clases del Servidor:**
 
-![Diagrama Servidor](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/main/DiagramaClaseIT1Server.png?raw=true)
+![Diagrama Servidor](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it1/Resource/DiagramaClses_Servidor.png?raw=true)
 
 
 
