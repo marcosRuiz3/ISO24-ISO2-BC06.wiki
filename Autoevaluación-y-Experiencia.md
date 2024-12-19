@@ -36,7 +36,7 @@ Desde mi punto de vista el laboratorio de la asignatura nos permite empezar a ha
 
 ### Aspectos en los que he mejorado
 
-La realización de este proyecto me ha ayudado a mejorar mi capacidad de organización del tiempo y a entender lo que realmente significa trabajar en equipo. Del mismo modo, este trabajo me ha permitido comprender a la importancia que tiene trabajar de forma metódica y constante, aspecto que sin duda es y será clave de cara a mi futura vida labora.
+La realización de este proyecto me ha ayudado a mejorar mi capacidad de organización del tiempo y a entender lo que realmente significa trabajar en equipo. Del mismo modo, este trabajo me ha permitido comprender a la importancia que tiene trabajar de forma metódica y constante, aspecto que sin duda es y será clave de cara a mi futura vida laboral.
 
 ## Álvaro García Martínez
 
