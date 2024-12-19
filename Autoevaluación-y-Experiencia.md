@@ -38,7 +38,7 @@ Github, markdown, Maven, Junit. Además de afianzar mis conocimientos sobre inge
 
 ### Opinión personal
 
-Desde mi punto de vista el laboratorio de la asignatura nos permite empezar a hacernos a la idea de la magnitud real que tiene realizar un proyecto. Sin duda alguna es una buen punto de partida de cara a entender la importancia de conceptos como el de metodología de desarrollo. Del mismo modo, el haber trabajado con el mismo grupo de personas a lo largo de tantos meses nos enseña que es vital saber organizarse y distribuir el trabajo de manera realista, equitativa y, en la medida de lo posible, adecuándose a las habilidades de cada uno de los miembros del equipo. En base a la cantidad de tiempo invertido, así como al trabajo realizado considero que merezco una nota de 6'5/10.
+Desde mi punto de vista el laboratorio de la asignatura nos permite empezar a hacernos a la idea de la magnitud real que tiene realizar un proyecto. Sin duda alguna es una buen punto de partida de cara a entender la importancia de conceptos como el de metodología de desarrollo. Del mismo modo, el haber trabajado con el mismo grupo de personas a lo largo de tantos meses nos enseña que es vital saber organizarse y distribuir el trabajo de manera realista, equitativa y, en la medida de lo posible, adecuándose a las habilidades de cada uno de los miembros del equipo. En base a la cantidad de tiempo invertido, así como al trabajo realizado considero que merezco una nota de 7'5/10.
 
 ### Aspectos en los que he mejorado
 
