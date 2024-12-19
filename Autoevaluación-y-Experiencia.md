@@ -51,3 +51,5 @@ La realización de este proyecto me ha ayudado a mejorar mi capacidad de organiz
 ### Aspectos en los que he mejorado
 
 # Evaluación general y nota prevista
+Trabajar en este proyecto ha sido una experiencia increíblemente valiosa para todo el equipo. La colaboración efectiva ha sido fundamental para nuestro éxito, permitiéndonos corregir errores de configuración y otros problemas que surgieron a lo largo del camino. La organización de tareas ha demostrado ser primordial; dividir el proyecto en iteraciones manejables y asignar responsabilidades claras nos ha permitido mantenernos enfocados y avanzar de manera ordenada. Gracias al trabajo en equipo, hemos podido compartir conocimientos, apoyarnos mutuamente y resolver problemas juntos, lo que ha fortalecido nuestra cohesión y eficiencia. Esta experiencia nos ha enseñado la importancia de la comunicación constante y la coordinación en un entorno de equipo, habilidades que son cruciales en cualquier contexto empresarial.
+Si tuviéramos que calificarnos, nos pondríamos mínimo 8/10 porque a pesar de alguna falta de coordinación y de configuración debido al entorno hemos sabido sobreponernos. 
