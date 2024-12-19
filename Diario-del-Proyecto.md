@@ -2,7 +2,7 @@
 
 ### Inicio del Proyecto
 - Al principio del proyecto, estábamos un poco perdidos debido a la gran cantidad de información en el enunciado. No sabíamos cómo abordarla de manera efectiva.
-- A partir de la Iteración 1, logramos establecer un plan claro y definimos los pasos a seguir, lo que facilitó mucho el trabajo en equipo.
+- A partir de la Iteración 0, logramos establecer un plan claro y definimos los pasos a seguir, lo que facilitó mucho el trabajo en equipo.
 
 ### Problemas con GitHub y Eclipse
 - **Enlace con GitHub:** A la hora de enlazar Eclipse con GitHub, algunos miembros del equipo tuvieron problemas. La configuración solo permitía copiar el SSH en lugar de escribir el nombre de usuario y la contraseña. Esto causó confusión y retrasos en la sincronización inicial del repositorio.
