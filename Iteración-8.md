@@ -16,7 +16,7 @@ Dicho es requisito se apoyará de forma importante sobre las características de
 
 Cliente
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/BC06/Resource/DiagramaAn%C3%A1lisis_Cliente.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/Resource/DiagramaAn%C3%A1lisis_Cliente.png?raw=true)
 
 
 
@@ -24,7 +24,7 @@ Cliente
 Servidor
 
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/BC06/Resource/DiagramaAn%C3%A1lisis_Servidor.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/Resource/DiagramaAn%C3%A1lisis_Servidor.png?raw=true)
 
 
 # Diseño
@@ -32,8 +32,8 @@ Servidor
 
 Cliente
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/BC06/Resource/DiagramaClaseIT8_Cliente.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/Resource/DiagramaClases_Cliente.png?raw=true)
 
 Servidor
 
-![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/BC06/Resource/DiagramaClaseIT8_Servidor.png?raw=true)
+![Alt](https://github.com/marcosRuiz3/ISO24-ISO2-BC06/blob/it8-Medici%C3%B3nEvaluaci%C3%B3nCalidad/Resource/DiagramaClases_Servidor.png?raw=true)
