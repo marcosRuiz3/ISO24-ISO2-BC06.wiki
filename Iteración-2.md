@@ -1,4 +1,4 @@
-# REQUISITOS 
+# Requisitos
 
 **Nombre:** `R.F.1` Compartición y gestión de permisos.  
 
@@ -15,7 +15,7 @@ Por lo tanto, podemos destacar tres funcionalidades que son:
 * `Autorización del uso del dato:` Los usuarios deben poder autorizar o revocar el uso de los datos compartidos en cualquier momento. 
 
 
-# ANÁLISIS 
+# Análisis 
 
  
 
@@ -30,7 +30,7 @@ Del lado del servidor:
 
 
 
-# DISEÑO 
+# Diseño 
 
  
 
