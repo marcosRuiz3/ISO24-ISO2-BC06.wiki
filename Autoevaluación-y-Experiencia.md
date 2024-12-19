@@ -4,8 +4,10 @@
 
 ### Opinión personal
 
-### Aspectos en los que he mejorado
+Trabajar en este proyecto utilizando la metodología del Proceso Unificado de Desarrollo (UDP) ha sido una experiencia increíblemente enriquecedora para mí. He aprendido mucho sobre cómo se puede trabajar en una empresa, especialmente en términos de gestión de proyectos y colaboración en equipo. La estructura iterativa e incremental del UDP me ha permitido abordar cada fase del proyecto de manera ordenada y eficiente, asegurando que cada funcionalidad se desarrolle y se integre correctamente. La experiencia de trabajar en equipo y comunicarse de manera efectiva ha sido muy buena, ya que he visto de primera mano cómo la colaboración y la alineación de objetivos son cruciales para el éxito de un proyecto. Sinceramente, basándome en el tiempo invertido y, sobre todo, en los quebraderos de cabeza que me ha supuesto entender algunas cosas, creo que merezco una nota de 8'5/10.
 
+### Aspectos en los que he mejorado
+He mejorado mis habilidades en el análisis y diseño de sistemas, creando diagramas de clases y de análisis que reflejan claramente la arquitectura del sistema y las relaciones entre los componentes. Además, he aprendido la importancia de la documentación clara y detallada, lo que facilita la comprensión y el mantenimiento del proyecto a largo plazo. Por último, he aprendido sobre otras herramientas como Maven, JUnit, Surfire, Jacoco y, sobre todo, GitHub que antes no conocía y ahora conozco algo más en profundidad.
 
 ## Pedro Vizcaino Arroyo
 
