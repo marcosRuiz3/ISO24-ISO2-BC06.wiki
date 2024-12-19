@@ -13,7 +13,11 @@ He mejorado mis habilidades en el análisis y diseño de sistemas, creando diagr
 
 ### Opinión personal
 
+La verdad que el laboratorio de ISO2 me ha gustado mucho, ya que al contrario que los de muchas asignaturas busca crear una situación similar a la que tendremos en nuestro ambiente laboral, lo cual se agradece, además nos ha ayudado a realizar planificaciones y a intentar seguirlas en la medida de lo posible, mostrándonos incluso que en la mayoría de los casos tendremos que realizar modificaciones en esta debido a incidencias que no habías contemplado desde un principio. Con respecto a la nota creo que he tenido un buen papel por lo que creo que será entorno a un 8/10.
+
 ### Aspectos en los que he mejorado
+Con respecto a todo aquello en lo que he mejorado, ha sido una de la asignaturas que más herramientas me ha ayudado a conocer y ha aprender. Por ejemplo:
+Github, markdown, Maven, Junit. Además de afianzar mis conocimientos sobre ingeniería del software.
 
 
 ## Samuel Valiente López 
